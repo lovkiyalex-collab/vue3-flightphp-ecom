@@ -1,18 +1,28 @@
 {
-    "name": "publitiva/vite-flightphp",
+    "name": "lovkiyalex-collab/ue3-flightphp-ecom",
     "version": "1.0.0",
-    "description": "Proyecto Vite basado en flightphp/skeleton adaptado",
-    "keywords": ["microframework", "rest", "vite", "boilerplate", "skeleton"],
+    "description": "A simple e-commerce application built with FlightPHP microframework and Vite for frontend development.",
+    "keywords": [
+        "microframework",
+        "rest",
+        "vite",
+        "boilerplate",
+        "skeleton",
+        "e-commerce",
+        "php",
+        "flightphp",
+        "vue"
+    ],
     "authors": [
         {
-            "name": "Paulo Ramos",
-            "email": "pauloramosc@gmail.com"
+            "name": "Matviichuk Alexander",
+            "email": "job.matviichuk@gmail.com"
         }
     ],
     "require": {
         "php": "^8.0",
         "ext-json": "*",
-        "vlucas/phpdotenv": "^5.5",
+        "vlucas/phpdotenv": "^5.6",
         "flightphp/core": "^3.0",
         "flightphp/session": "^0.3.0",
         "tracy/tracy": "^2.9"
@@ -24,7 +34,7 @@
     "scripts": {
         "start": "php -S localhost:8000 -t public",
         "comand_cmd": [
-            "@php -r \"copy('app/config/config_sample.php', 'app/config/config.php');\"",
+            "@php -r \"@mkdir('app/controllers', 0777, true);\"",
             "@php -r \"@mkdir('app/models', 0777, true);\"",
             "@php -r \"@mkdir('app/utils', 0777, true);\"",
             "@php -r \"@mkdir('app/storage/cache', 0777, true);\"",

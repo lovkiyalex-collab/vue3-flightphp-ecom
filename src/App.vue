@@ -8,7 +8,7 @@ import Drawer from './components/Drawer.vue'
 
 onMounted(async () => {
   try {
-    const { data } = await axios.get('https://jsonplaceholder.typicode.com/albums')
+    const { data } = await axios.get('https://shop.my/')
     console.log(data)
   } catch (error) {
     console.error('Error fetching data:', error)
