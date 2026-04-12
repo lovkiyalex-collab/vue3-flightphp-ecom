@@ -1,4 +1,11 @@
 <script setup>
+defineProps({
+  items: {
+    type: Array,
+    required: true,
+  },
+})
+
 import Card from './Card.vue'
 
 const onClickAdd = () => {
@@ -12,16 +19,15 @@ const onClickFavorite = () => {
 
 <template>
   <div class="grid grid-cols-4 gap-8">
-    <Card title="Sneaker 1" image-url="/sneakers/sneakers-2.jpg" :price="150" :is-favorite="true" />
     <Card
-      title="Sneaker 2"
-      image-url="/sneakers/sneakers-3.jpg"
-      :price="160"
-      :is-added="true"
-      v-on:click-add="onClickAdd"
-      v-on:click-favorite="onClickFavorite"
+      v-for="item in items"
+      :key="item.id"
+      :id="item.id"
+      :title="item.title"
+      :image-url="item.imageUrl"
+      :price="item.price"
+      :is-favorite="item.isFavorite"
+      :is-added="item.isAdded"
     />
-    <Card title="Sneaker 3" image-url="/sneakers/sneakers-4.jpg" :price="170" />
-    <Card title="Sneaker 4" image-url="/sneakers/sneakers-5.jpg" :price="180" />
   </div>
 </template>
